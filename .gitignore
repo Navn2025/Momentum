@@ -1,0 +1,28 @@
+# Python
+server/.venv/
+server/__pycache__/
+**/__pycache__/
+*.pyc
+server/.pytest_cache/
+server/.ruff_cache/
+
+# Env
+.env
+server/.env
+client/.env
+
+# Node
+client/node_modules/
+client/dist/
+
+# Uploaded files
+server/uploads/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
